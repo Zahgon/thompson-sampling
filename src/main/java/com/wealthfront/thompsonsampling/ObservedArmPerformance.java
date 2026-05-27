@@ -4,71 +4,54 @@ import java.util.Objects;
 
 public class ObservedArmPerformance {
 
-  private String variantName;
-  private long successes;
-  private long failures;
+    private String variantName;
 
-  public ObservedArmPerformance(String variantName, long successes, long failures) {
-    this.variantName = variantName;
-    this.successes = successes;
-    this.failures = failures;
-  }
+    private long successes;
 
-  public long getSuccesses() {
-    return successes;
-  }
+    private long failures;
 
-  public long getFailures() {
-    return failures;
-  }
-
-  public String getVariantName() {
-    return variantName;
-  }
-
-  public long getTotal() {
-    return successes + failures;
-  }
-
-  public ObservedArmPerformance add(ObservedArmPerformance that) {
-    if (!that.getVariantName().equals(variantName)) {
-      throw new IllegalArgumentException(String.format(
-          "Cannot add performance of different variant %s! Existing variant: %s",
-          that.getVariantName(), variantName));
+    public ObservedArmPerformance(String variantName, long successes, long failures) {
+        this.variantName = variantName;
+        this.successes = successes;
+        this.failures = failures;
     }
-    successes = successes + that.successes;
-    failures = failures + that.failures;
-    return this;
-  }
 
-  public double getExpectedConversionRate() {
-    if (successes + failures == 0) {
-      return 0.0;
+    public long getSuccesses() {
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
-    return (double) successes / (successes + failures);
-  }
 
-  @Override
-  public boolean equals(Object o) {
-    if (this == o) {
-      return true;
+    public long getFailures() {
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
-    if (o == null || getClass() != o.getClass()) {
-      return false;
+
+    public String getVariantName() {
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
-    ObservedArmPerformance that = (ObservedArmPerformance) o;
-    return successes == that.successes && failures == that.failures &&
-        Objects.equals(variantName, that.variantName);
-  }
 
-  @Override
-  public int hashCode() {
-    return Objects.hash(variantName, successes, failures);
-  }
+    public long getTotal() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-  @Override
-  public String toString() {
-    return String.format("%s (%d,%d)", variantName, successes, failures);
-  }
+    public ObservedArmPerformance add(ObservedArmPerformance that) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
+    public double getExpectedConversionRate() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    @Override
+    public boolean equals(Object o) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    @Override
+    public int hashCode() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    @Override
+    public String toString() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 }

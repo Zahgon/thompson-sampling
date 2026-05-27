@@ -11,3 +11,8 @@
 
 # Maven-Generated Files #
 target/
+
+.aider*
+logs/
+.commit0_scripts/
+.github/workflows/

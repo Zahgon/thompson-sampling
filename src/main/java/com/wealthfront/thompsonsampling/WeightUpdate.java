@@ -5,29 +5,27 @@ import java.util.Optional;
 
 public class WeightUpdate {
 
-  private final Map<String, Double> weightByVariantName;
-  private final Optional<String> maybeWinningVariant;
-  private final Map<String, ObservedArmPerformance> performancesByVariantName;
+    private final Map<String, Double> weightByVariantName;
 
-  public WeightUpdate(
-      Map<String, Double> weightByVariantName,
-      Optional<String> maybeWinningVariant,
-      Map<String, ObservedArmPerformance> performancesByVariantName) {
-    this.weightByVariantName = weightByVariantName;
-    this.maybeWinningVariant = maybeWinningVariant;
-    this.performancesByVariantName = performancesByVariantName;
-  }
+    private final Optional<String> maybeWinningVariant;
 
-  public Map<String, Double> getWeightByVariantName() {
-    return weightByVariantName;
-  }
+    private final Map<String, ObservedArmPerformance> performancesByVariantName;
 
-  public Optional<String> getMaybeWinningVariant() {
-    return maybeWinningVariant;
-  }
+    public WeightUpdate(Map<String, Double> weightByVariantName, Optional<String> maybeWinningVariant, Map<String, ObservedArmPerformance> performancesByVariantName) {
+        this.weightByVariantName = weightByVariantName;
+        this.maybeWinningVariant = maybeWinningVariant;
+        this.performancesByVariantName = performancesByVariantName;
+    }
 
-  public Map<String, ObservedArmPerformance> getPerformancesByVariantName() {
-    return performancesByVariantName;
-  }
+    public Map<String, Double> getWeightByVariantName() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
+    public Optional<String> getMaybeWinningVariant() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    public Map<String, ObservedArmPerformance> getPerformancesByVariantName() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 }
